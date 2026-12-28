@@ -10,7 +10,7 @@ INSERT INTO `currency` (`uid`, `name`, `full_name`, `payout_limit`, `tx_fee`, `p
 (11, 'XMR', 'Monero (payout limit 0.001, fee 0.00001)', 0.001, 0.00001, 0, '', 'https://moneroblocks.info/tx/', 'https://api.coingecko.com/api/v3/coins/monero', 0.000067534962029369),
 (12, 'TRX', 'Tron (payout limit 1, fee 0)', 1, 0, 0, 'https://tronscan.org/#/address/', 'https://tronscan.org/#/transaction/', 'https://api.coingecko.com/api/v3/coins/tron', 0.19243243243243),
 (13, 'RDD', 'Reddcoin (payout limit 1, fee 0.002)', 1, 0.002, 0, 'https://live.reddcoin.com/address/', 'https://live.reddcoin.com/tx/', 'https://api.coingecko.com/api/v3/coins/reddcoin', 3.1662034463591),
-(14, 'NANO', 'Nano (payout limit 0.1, fee 0)', 0.1, 0, 0, 'https://www.nanode.co/account/', 'https://www.nanode.co/block/', 'https://api.coingecko.com/api/v3/coins/nano', 0.0049048480151554),
+(14, 'NANO', 'Nano (payout limit 0.1, fee 0)', 0.1, 0, 0, 'https://nanexplorer.com/nano/accounts/', 'https://nanexplorer.com/nano/blocks/', 'https://api.coingecko.com/api/v3/coins/nano', 0.0049048480151554),
 (15, 'WAVES', 'Waves (payout limit 0.1, fee 0)', 0.1, 0, 0, 'https://wavesexplorer.com/address/', 'https://wavesexplorer.com/tx/', 'https://api.coingecko.com/api/v3/coins/waves', 0.0033120130247703),
 (16, 'BBP', 'Biblepay (payout limit 100, fee 0)', 100, 0, 0, 'http://explorer.biblepay.org/address/', 'http://explorer.biblepay.org/tx/', 'https://api.coingecko.com/api/v3/coins/biblepay', 14.24),
 (17, 'XRP', 'Ripple (payout limit 0.1, fee 0)', 0.1, 0, 0, 'https://xrpcharts.ripple.com/#/graph/', 'https://xrpcharts.ripple.com/#/graph/', 'https://api.coingecko.com/api/v3/coins/ripple', 0.015353099730458);
